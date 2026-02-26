@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Ejemplo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .btn-hover:hover {
+            transform: scale(1.10);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        body::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-center">
+            <a href="#" class="text-2xl font-bold text-gray-900">Metodos Tech</a>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Producto 1 -->
+            <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                <img src="https://i.pinimg.com/736x/a0/eb/a0/a0eba0da29ed67b2dfbcdd5ac98c0c98.jpg" class="w-full h-auto rounded-lg mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Cuentas SD x20</h3>
+                <p class="text-indigo-600 font-bold mt-2">$147.00</p>
+                <a href="https://paypal.me/LorenaSalsa" target="_blank">
+                    <button class="mt-4 w-full bg-indigo-600 text-white py-2 px-4 rounded-full font-semibold transition-all btn-hover">
+                        Comprar
+                    </button>
+                </a>
+            </div>
+            
+            <!-- Producto 2 -->
+            <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                <img src="https://i.pinimg.com/736x/5e/3e/c1/5e3ec1529a9920f2d929e1abf53c01f9.jpg" class="w-full h-auto rounded-lg mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Cuentas EU x1</h3>
+                <p class="text-indigo-600 font-bold mt-2">$269.99</p>
+                <a href="https://paypal.me/LorenaSalsa" target="_blank">
+                    <button class="mt-4 w-full bg-indigo-600 text-white py-2 px-4 rounded-full font-semibold transition-all btn-hover">
+                        Comprar
+                    </button>
+                </a>
+            </div>
+            
+            <!-- Producto 3 -->
+            <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                <img src="https://i.pinimg.com/736x/91/43/95/914395bb94caf28b6e99ef0c8f83afe2.jpg" class="w-full h-auto rounded-lg mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Metodos PDF x100</h3>
+                <p class="text-indigo-600 font-bold mt-2">$20.50</p>
+                <a href="https://paypal.me/LorenaSalsa" target="_blank">
+                    <button class="mt-4 w-full bg-indigo-600 text-white py-2 px-4 rounded-full font-semibold transition-all btn-hover">
+                        Comprar
+                    </button>
+                </a>
+            </div>
+            
+            <!-- Producto 4 -->
+            <div class="bg-white rounded-lg shadow-md p-6 text-center">
+                <img src="https://i.pinimg.com/736x/b7/19/87/b7198771222c74b52116be0f7d18b700.jpg" class="w-full h-auto rounded-lg mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Numeros EU x50</h3>
+                <p class="text-indigo-600 font-bold mt-2">$20.99</p>
+                <a href="https://paypal.me/LorenaSalsa" target="_blank">
+                    <button class="mt-4 w-full bg-indigo-600 text-white py-2 px-4 rounded-full font-semibold transition-all btn-hover">
+                        Comprar
+                    </button>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Metodos Tech. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>v
